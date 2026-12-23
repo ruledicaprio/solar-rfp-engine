@@ -35,12 +35,11 @@ never by an assistant or bot identity.
 
 ## Data & tool sources
 
-Radiance is one input tool among several this toolkit is meant to lean on.
-Not implemented yet — noted here as the intended source list for future
-work:
+Radiance is one input tool among several. `pvsim/` already uses pvlib and
+PVGIS; the wind, snow and weight-capacity sources are planned.
 
 - **Radiance** — daylighting/irradiance simulation (`rural-star-sjednica/`,
-  `src/radiance_engine.py`). Binaries live in the gitignored `bin/`/`lib/`
+  `rural-star-sjednica/src/radiance_engine.py`). Binaries live in the gitignored `bin/`/`lib/`
   (see repo history below) — install from radiance-online.org if missing.
 - **pvlib** — PV yield modeling (`pvsim/`).
 - **PVGIS** — solar irradiation data source (API v5.3, cached by `pvsim/`).
@@ -71,14 +70,14 @@ work:
   `D:\sjednica-hybrid-solar-BACKUP-20260806.bundle` (local only).
 - **2026-08-13**: `bin/`/`lib/` restored locally (still gitignored, not
   re-vendored into git) from a stale pre-rename clone that was otherwise
-  retired — `src/radiance_engine.py`, `src/skies_engine.py` and
-  `src/generate_false_color.py` are runnable again.
+  retired — `radiance_engine.py`, `skies_engine.py` and
+  `generate_false_color.py` (in `rural-star-sjednica/src/`) need them to run.
 - **2026-09-11: history rewritten, force-pushed.** AI attribution was
   removed from every commit on `main` and the working branches: attribution
   trailers dropped, and the commits authored by assistant or bot identities
   reassigned to the owner. File trees are unchanged; only commit messages and
   identities differ. Pre-rewrite backup bundle:
-  `C:\Users\Rusmir\solar-rfp-engine-BACKUP-20260911.bundle` (local only).
+  `C:\Users\Rusmir\archive\git-backups\solar-rfp-engine-BACKUP-20260911.bundle` (local only).
 
 ## Active initiative: RFP / proposal documents
 
